@@ -8,6 +8,7 @@ Perhaps a cup of coffee would be very appreciated...
 ## Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![Golang](https://img.shields.io/badge/Golang-3178C6?logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Remix](https://img.shields.io/badge/Remix-000000?logo=remix&logoColor=white)
